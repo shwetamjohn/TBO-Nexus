@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e7490"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="280" height="200" fill="url(#sky)"/>
+  <circle cx="222" cy="48" r="22" fill="#22d3ee" opacity="0.85"/>
+  <rect x="85" y="42" width="38" height="113" rx="3" fill="#e2e8f0" opacity="0.92"/>
+            <rect x="145" y="52" width="38" height="103" rx="3" fill="#cbd5e1" opacity="0.9"/>
+            <rect x="75" y="38" width="122" height="10" rx="5" fill="#f8fafc" opacity="0.95"/>
+  <rect y="152" width="280" height="48" fill="url(#pool)" opacity="0.94"/>
+  <path d="M18 168 Q95 162 175 169 T265 166" stroke="#bae6fd" stroke-width="2" fill="none" opacity="0.55"/>
+  <rect x="12" y="168" width="112" height="20" rx="10" fill="#0f172a" opacity="0.65"/>
+  <text x="22" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#f8fafc">Marina Bay</text>
+</svg>
