@@ -1,14 +1,12 @@
 import { Router } from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { resolveProjectRoot } from '../paths.js';
 import { inventoryStore } from '../store/inventoryStore.js';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const SAMPLE_CSV_PATH = path.resolve(
-  __dirname,
-  '../../../data/fixtures/sample_dirty_upload.csv'
+const SAMPLE_CSV_PATH = path.join(
+  resolveProjectRoot(import.meta.url),
+  'data/fixtures/sample_dirty_upload.csv'
 );
 
 export const adminRouter = Router();

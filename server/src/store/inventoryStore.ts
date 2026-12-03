@@ -1,6 +1,5 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import type {
   BookingAddonItem,
   BookingRecord,
@@ -21,10 +20,9 @@ import {
   validateRawListing
 } from '../ingestion/normalize.js';
 import { makePairKey, resolveInventoryClusters } from '../matching/engine.js';
+import { resolveProjectRoot } from '../paths.js';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const ROOT_DIR = path.resolve(__dirname, '../../..');
+const ROOT_DIR = resolveProjectRoot(import.meta.url);
 
 function readJson<T>(relativePath: string): T {
   const fullPath = path.join(ROOT_DIR, relativePath);
