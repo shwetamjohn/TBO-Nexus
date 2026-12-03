@@ -1,0 +1,217 @@
+[
+  {
+    "supplier": "DidaTravel",
+    "supplierHotelCode": "DD-44101",
+    "name": "Grand Plaza Hotel - Dubai",
+    "address": "Al Rigga St, Deira District, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "18422",
+    "phone": "+971 4 295 8000",
+    "starRating": 4,
+    "propertyType": "Hotel",
+    "latitude": 25.2640,
+    "longitude": 55.3229,
+    "amenities": ["Free Wi-Fi", "Pool", "Gym", "Spa"],
+    "description": "Central Deira business and leisure hotel with full breakfast package.",
+    "imageUrl": "/hotels/grand-plaza.svg",
+    "offers": [
+      {
+        "offerCode": "DD-GP-DLX",
+        "roomType": "DLX - Deluxe Room",
+        "mealPlan": "Breakfast",
+        "cancellation": "Free cancellation until 12 Dec 2026",
+        "freeCancelUntil": "2026-12-12T23:59:00Z",
+        "basePrice": 31155,
+        "taxesAndFees": 3720,
+        "availability": "Available",
+        "roomsLeft": 5,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "DidaTravel",
+    "supplierHotelCode": "DD-44102",
+    "name": "ROVE DOWNTOWN",
+    "address": "312 Happiness St, Downtown Dubai, UAE",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "119444",
+    "phone": "+971-4-5619000",
+    "starRating": 3,
+    "propertyType": "Hotel",
+    "latitude": 25.2006,
+    "longitude": 55.2806,
+    "amenities": ["Free Wi-Fi", "Outdoor Pool", "Gym"],
+    "description": "Smart modern hotel within walking distance of Dubai Mall.",
+    "imageUrl": "/hotels/rove-downtown.svg",
+    "offers": [
+      {
+        "offerCode": "DD-RD-BB",
+        "roomType": "Rover Room Twin",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 13 Dec 2026",
+        "freeCancelUntil": "2026-12-13T18:00:00Z",
+        "basePrice": 18550,
+        "taxesAndFees": 2225,
+        "availability": "Available",
+        "roomsLeft": 7,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "DidaTravel",
+    "supplierHotelCode": "DD-44103",
+    "name": "Atlantis The Palm Dubai",
+    "address": "Crescent Road, Palm Jumeirah, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "211222",
+    "phone": "97144262000",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 25.1303,
+    "longitude": 55.1170,
+    "amenities": ["Private Beach", "Aquaventure", "Free Wi-Fi", "Spa"],
+    "description": "Iconic ocean-themed Palm Jumeirah resort with unlimited waterpark entry.",
+    "imageUrl": "/hotels/atlantis-palm.svg",
+    "offers": [
+      {
+        "offerCode": "DD-ATP-DLX",
+        "roomType": "Deluxe Palm Queen",
+        "mealPlan": "RO",
+        "cancellation": "Non-refundable",
+        "basePrice": 46500,
+        "taxesAndFees": 6045,
+        "availability": "Available",
+        "roomsLeft": 3,
+        "simulateRevalidation": "PRICE_DROP"
+      }
+    ]
+  },
+  {
+    "supplier": "DidaTravel",
+    "supplierHotelCode": "DD-44104",
+    "name": "Hilton Dubai The Walk",
+    "address": "The Walk JBR, Dubai Marina, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "2431",
+    "phone": "+971 4 318 2999",
+    "starRating": 4,
+    "propertyType": "Hotel Apartments",
+    "latitude": 25.0781,
+    "longitude": 55.1340,
+    "amenities": ["Pool", "Free Wi-Fi", "Kitchenette", "Beach Access"],
+    "description": "Suites and studios on JBR The Walk connected by skybridge to Hilton Dubai Jumeirah.",
+    "imageUrl": "/hotels/hilton-jbr.svg",
+    "offers": [
+      {
+        "offerCode": "DD-HTW-STU",
+        "roomType": "Deluxe Studio Marina View",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 12 Dec 2026",
+        "freeCancelUntil": "2026-12-12T23:59:00Z",
+        "basePrice": 28600,
+        "taxesAndFees": 3718,
+        "availability": "Available",
+        "roomsLeft": 6,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "DidaTravel",
+    "supplierHotelCode": "DD-44105",
+    "name": "Premier Inn Al Jaddaf Hotel (Metro)",
+    "address": "Culture Village Street, Al Jaddaf, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "",
+    "phone": "+971 4 521 9200",
+    "starRating": 3,
+    "propertyType": "Hotel",
+    "latitude": 25.2193,
+    "longitude": 55.3249,
+    "amenities": ["Pool", "WiFi", "Shuttle"],
+    "description": "Convenient budget-friendly hotel near Al Jaddaf Metro Station.",
+    "imageUrl": "/hotels/premier-inn.svg",
+    "offers": [
+      {
+        "offerCode": "DD-PIJ-RO",
+        "roomType": "Standard Twin",
+        "mealPlan": "RO",
+        "cancellation": "Non-refundable",
+        "basePrice": 10800,
+        "taxesAndFees": 1296,
+        "availability": "Available",
+        "roomsLeft": 9,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "DidaTravel",
+    "supplierHotelCode": "DD-44106",
+    "name": "Holiday Inn Dubai Festival City",
+    "address": "Festival Boulevard, Dubai Festival City, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "29355",
+    "phone": "+971 4 701 1111",
+    "starRating": 4,
+    "propertyType": "Hotel",
+    "latitude": 25.2224,
+    "longitude": 55.3521,
+    "amenities": ["Free Wi-Fi", "Pool", "Mall Access", "Gym"],
+    "description": "Creekfront 4-star hotel directly linked to Dubai Festival City Mall.",
+    "imageUrl": "/hotels/holiday-inn-fc.svg",
+    "offers": [
+      {
+        "offerCode": "DD-HIF-STD",
+        "roomType": "Standard Creek View",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 11 Dec 2026",
+        "freeCancelUntil": "2026-12-11T23:59:00Z",
+        "basePrice": 21400,
+        "taxesAndFees": 2568,
+        "availability": "Available",
+        "roomsLeft": 6,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "DidaTravel",
+    "supplierHotelCode": "DD-SIN-601",
+    "name": "Parkroyal Collection Marina Bay",
+    "address": "6 Raffles Boulevard, Marina Square, Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "postalCode": "039594",
+    "phone": "+65 6845 1000",
+    "starRating": 5,
+    "propertyType": "Hotel",
+    "latitude": 1.2913,
+    "longitude": 103.8576,
+    "amenities": ["Garden Atrium", "Pool", "Free Wi-Fi", "Gym"],
+    "description": "Biophilic luxury hotel in Marina Square with indoor sky-lit garden atrium.",
+    "imageUrl": "/hotels/parkroyal-sg.svg",
+    "offers": [
+      {
+        "offerCode": "DD-PR-URB",
+        "roomType": "Urban Deluxe",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 12 Dec 2026",
+        "freeCancelUntil": "2026-12-12T23:59:00Z",
+        "basePrice": 36800,
+        "taxesAndFees": 6624,
+        "availability": "Available",
+        "roomsLeft": 5,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  }
+]

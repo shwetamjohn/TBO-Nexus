@@ -1,0 +1,311 @@
+[
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-101",
+    "name": "Grand Plaza Hotel - Dubai",
+    "address": "Al Rigga Road, Deira, PO Box 18422, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "18422",
+    "phone": "+971-4-295-8000",
+    "starRating": 4,
+    "propertyType": "Hotel",
+    "latitude": 25.2642,
+    "longitude": 55.3231,
+    "amenities": ["Free Wi-Fi", "Swimming Pool", "Fitness Center", "Airport Shuttle", "Spa"],
+    "description": "A refined stay in central Deira with quick metro access, rooftop pool, and business-ready rooms.",
+    "imageUrl": "/hotels/grand-plaza.svg",
+    "offers": [
+      {
+        "offerCode": "HB-GP-DLX",
+        "roomType": "DBL.DX - Deluxe Room",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 12 Dec 2026",
+        "freeCancelUntil": "2026-12-12T23:59:00Z",
+        "basePrice": 29760,
+        "taxesAndFees": 3720,
+        "availability": "Available",
+        "roomsLeft": 6,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-102",
+    "name": "Jumeirah Beach Resort",
+    "address": "Jumeirah Beach Road, Umm Suqeim 3, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "11416",
+    "phone": "+971 4 348 0000",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 25.1419,
+    "longitude": 55.1897,
+    "amenities": ["Private Beach", "Free Wi-Fi", "Pool", "Kids Club", "Spa"],
+    "description": "Iconic beachfront resort overlooking the Arabian Gulf with direct waterpark access and family suites.",
+    "imageUrl": "/hotels/jumeirah-beach.svg",
+    "offers": [
+      {
+        "offerCode": "HB-JBR-STD",
+        "roomType": "Ocean Deluxe Twin",
+        "mealPlan": "Breakfast Included",
+        "cancellation": "Free cancellation until 11 Dec 2026",
+        "freeCancelUntil": "2026-12-11T23:59:00Z",
+        "basePrice": 35100,
+        "taxesAndFees": 4680,
+        "availability": "Available",
+        "roomsLeft": 4,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-103",
+    "name": "Rove Downtown Dubai",
+    "address": "312 Al Mustaqbal Street, Zabeel 2, Downtown Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "119444",
+    "phone": "+971 4 561 9000",
+    "starRating": 3,
+    "propertyType": "Hotel",
+    "latitude": 25.2008,
+    "longitude": 55.2804,
+    "amenities": ["Free Wi-Fi", "24h Gym", "Outdoor Pool", "Co-working Lounge"],
+    "description": "Walkable contemporary hotel minutes from Dubai Mall and Burj Khalifa with late check-out options.",
+    "imageUrl": "/hotels/rove-downtown.svg",
+    "offers": [
+      {
+        "offerCode": "HB-RD-ROV",
+        "roomType": "Rover Room City View",
+        "mealPlan": "RO",
+        "cancellation": "Free cancellation until 13 Dec 2026",
+        "freeCancelUntil": "2026-12-13T18:00:00Z",
+        "basePrice": 18200,
+        "taxesAndFees": 2180,
+        "availability": "Available",
+        "roomsLeft": 9,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-104",
+    "name": "Atlantis, The Palm",
+    "address": "Crescent Road, The Palm Jumeirah, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "211222",
+    "phone": "+971 4 426 2000",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 25.1304,
+    "longitude": 55.1171,
+    "amenities": ["Aquaventure Access", "Private Beach", "Free Wi-Fi", "Spa", "Fine Dining"],
+    "description": "Landmark Palm Jumeirah destination resort with marine habitats, celebrity dining, and lagoon pools.",
+    "imageUrl": "/hotels/atlantis-palm.svg",
+    "offers": [
+      {
+        "offerCode": "HB-ATP-OCN",
+        "roomType": "Ocean King Room",
+        "mealPlan": "HB",
+        "cancellation": "Free cancellation until 08 Dec 2026",
+        "freeCancelUntil": "2026-12-08T23:59:00Z",
+        "basePrice": 52400,
+        "taxesAndFees": 6810,
+        "availability": "Limited",
+        "roomsLeft": 2,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-105",
+    "name": "JW Marriott Marquis Hotel Dubai",
+    "address": "Sheikh Zayed Road, Business Bay, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "121000",
+    "phone": "+971 4 414 0000",
+    "starRating": 5,
+    "propertyType": "Hotel",
+    "latitude": 25.1856,
+    "longitude": 55.2582,
+    "amenities": ["Free Wi-Fi", "Pool", "Executive Lounge", "Spa", "Gym"],
+    "description": "Twin-tower Business Bay flagship with panoramic skyline views, 12 dining venues, and convention floors.",
+    "imageUrl": "/hotels/jw-marquis.svg",
+    "offers": [
+      {
+        "offerCode": "HB-JWM-DLX",
+        "roomType": "Deluxe King Skyline",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 12 Dec 2026",
+        "freeCancelUntil": "2026-12-12T23:59:00Z",
+        "basePrice": 33900,
+        "taxesAndFees": 4400,
+        "availability": "Available",
+        "roomsLeft": 5,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-106",
+    "name": "Address Downtown Hotel",
+    "address": "Mohammed Bin Rashid Boulevard, Downtown Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "123234",
+    "phone": "+971 4 436 8888",
+    "starRating": 5,
+    "propertyType": "Hotel",
+    "latitude": 25.1957,
+    "longitude": 55.2768,
+    "amenities": ["Infinity Pool", "Free Wi-Fi", "Spa", "Burj View"],
+    "description": "Luxury flagship hotel directly facing Dubai Fountain and Burj Khalifa.",
+    "imageUrl": "/hotels/address-downtown.svg",
+    "offers": [
+      {
+        "offerCode": "HB-ADD-PRM",
+        "roomType": "Premier Fountain View",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 10 Dec 2026",
+        "freeCancelUntil": "2026-12-10T23:59:00Z",
+        "basePrice": 44800,
+        "taxesAndFees": 5820,
+        "availability": "Available",
+        "roomsLeft": 3,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-107",
+    "name": "Hilton Dubai Jumeirah",
+    "address": "The Walk, Jumeirah Beach Residence, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "2431",
+    "phone": "+971 4 318 2111",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 25.0772,
+    "longitude": 55.1332,
+    "amenities": ["Private Beach", "Pool", "Free Wi-Fi", "Gym", "Kids Club"],
+    "description": "Beachfront tower on JBR The Walk with private beach club and sea-facing balconies.",
+    "imageUrl": "/hotels/hilton-jbr.svg",
+    "offers": [
+      {
+        "offerCode": "HB-HDJ-SEA",
+        "roomType": "Deluxe Sea View",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 12 Dec 2026",
+        "freeCancelUntil": "2026-12-12T23:59:00Z",
+        "basePrice": 31400,
+        "taxesAndFees": 4080,
+        "availability": "Available",
+        "roomsLeft": 4,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-DXB-108",
+    "name": "Rove City Walk",
+    "address": "Al Wasl Road, City Walk, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "119444",
+    "phone": "+971 4 241 9400",
+    "starRating": 3,
+    "propertyType": "Hotel",
+    "latitude": 25.2071,
+    "longitude": 55.2619,
+    "amenities": ["Free Wi-Fi", "Pool", "Gym", "Self Laundry"],
+    "description": "Urban lifestyle hotel opposite Coca-Cola Arena in City Walk.",
+    "imageUrl": "/hotels/rove-citywalk.svg",
+    "offers": [
+      {
+        "offerCode": "HB-RCW-STD",
+        "roomType": "Rover Room Arena View",
+        "mealPlan": "RO",
+        "cancellation": "Free cancellation until 13 Dec 2026",
+        "freeCancelUntil": "2026-12-13T18:00:00Z",
+        "basePrice": 16900,
+        "taxesAndFees": 2030,
+        "availability": "Available",
+        "roomsLeft": 7,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-AUH-201",
+    "name": "Emirates Palace Mandarin Oriental",
+    "address": "West Corniche Road, Al Ras Al Akhdar, Abu Dhabi",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "postalCode": "39999",
+    "phone": "+971 2 690 9000",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 24.4616,
+    "longitude": 54.3173,
+    "amenities": ["Private Beach", "Marina", "Spa", "Free Wi-Fi", "Pool"],
+    "description": "Palatial Corniche beachfront sanctuary with private bay, landscaped gardens, and bespoke butler service.",
+    "imageUrl": "/hotels/emirates-palace.svg",
+    "offers": [
+      {
+        "offerCode": "HB-EPM-COR",
+        "roomType": "Coral Room Garden View",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 09 Dec 2026",
+        "freeCancelUntil": "2026-12-09T23:59:00Z",
+        "basePrice": 62500,
+        "taxesAndFees": 8120,
+        "availability": "Available",
+        "roomsLeft": 3,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "Hotelbeds",
+    "supplierHotelCode": "HB-SIN-301",
+    "name": "Marina Bay Sands Singapore",
+    "address": "10 Bayfront Avenue, Marina Bay, Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "postalCode": "018956",
+    "phone": "+65 6688 8868",
+    "starRating": 5,
+    "propertyType": "Hotel",
+    "latitude": 1.2834,
+    "longitude": 103.8607,
+    "amenities": ["Infinity Pool", "SkyPark", "Free Wi-Fi", "Spa", "Gym"],
+    "description": "Iconic three-tower waterfront integrated resort featuring the rooftop SkyPark Infinity Pool.",
+    "imageUrl": "/hotels/marina-bay.svg",
+    "offers": [
+      {
+        "offerCode": "HB-MBS-DLX",
+        "roomType": "Deluxe City View",
+        "mealPlan": "RO",
+        "cancellation": "Non-refundable",
+        "basePrice": 49500,
+        "taxesAndFees": 8910,
+        "availability": "Limited",
+        "roomsLeft": 2,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  }
+]

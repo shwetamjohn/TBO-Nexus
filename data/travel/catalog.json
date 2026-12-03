@@ -1,0 +1,160 @@
+{
+  "addOns": [
+    {
+      "id": "FLT-BOM-DXB-1",
+      "kind": "FLIGHT",
+      "city": "Dubai",
+      "title": "Emirates EK-501 Return (BOM ↔ DXB)",
+      "provider": "Emirates",
+      "timing": "15 Dec 04:30 -> 18 Dec 21:45",
+      "pricePerPerson": 24800,
+      "refundable": true,
+      "tags": ["Non-stop", "30kg Baggage"]
+    },
+    {
+      "id": "FLT-DEL-DXB-2",
+      "kind": "FLIGHT",
+      "city": "Dubai",
+      "title": "IndiGo 6E-1461 Return (DEL ↔ DXB)",
+      "provider": "IndiGo",
+      "timing": "15 Dec 07:15 -> 18 Dec 19:20",
+      "pricePerPerson": 18900,
+      "refundable": false,
+      "tags": ["Non-stop", "20kg Baggage"]
+    },
+    {
+      "id": "TRF-DXB-PVT",
+      "kind": "TRANSFER",
+      "city": "Dubai",
+      "title": "Private Sedan Airport Transfer (DXB ↔ Hotel)",
+      "provider": "TBO Transfers",
+      "timing": "Meet & Greet on arrival",
+      "pricePerPerson": 2400,
+      "refundable": true,
+      "tags": ["Private", "Flight-tracked"]
+    },
+    {
+      "id": "ACT-DXB-SAFARI",
+      "kind": "ACTIVITY",
+      "city": "Dubai",
+      "title": "Red Dunes Desert Safari & BBQ Dinner",
+      "provider": "Arabian Adventures",
+      "timing": "16 Dec 15:00 - 21:30",
+      "pricePerPerson": 4200,
+      "refundable": true,
+      "tags": ["Desert", "Dinner Included", "4x4 Pickup"]
+    },
+    {
+      "id": "ACT-DXB-BURJ",
+      "kind": "ACTIVITY",
+      "city": "Dubai",
+      "title": "Burj Khalifa At The Top (Level 124 & 125)",
+      "provider": "Emaar Entertainment",
+      "timing": "17 Dec 17:30 Sunset Slot",
+      "pricePerPerson": 3650,
+      "refundable": true,
+      "tags": ["Sightseeing", "Downtown", "Fast Track"]
+    },
+    {
+      "id": "ACT-DXB-CRUISE",
+      "kind": "ACTIVITY",
+      "city": "Dubai",
+      "title": "Dubai Marina Dhow Dinner Cruise",
+      "provider": "Rayna Tours",
+      "timing": "17 Dec 20:00 - 22:00",
+      "pricePerPerson": 2950,
+      "refundable": true,
+      "tags": ["Waterfront", "Dinner Included"]
+    },
+    {
+      "id": "FLT-BOM-AUH-1",
+      "kind": "FLIGHT",
+      "city": "Abu Dhabi",
+      "title": "Etihad EY-205 Return (BOM ↔ AUH)",
+      "provider": "Etihad Airways",
+      "timing": "15 Dec 05:10 -> 18 Dec 22:10",
+      "pricePerPerson": 23400,
+      "refundable": true,
+      "tags": ["Non-stop", "30kg Baggage"]
+    },
+    {
+      "id": "ACT-AUH-LOUVRE",
+      "kind": "ACTIVITY",
+      "city": "Abu Dhabi",
+      "title": "Louvre Abu Dhabi & Sheikh Zayed Mosque Tour",
+      "provider": "Abu Dhabi Classics",
+      "timing": "16 Dec 09:30 - 16:30",
+      "pricePerPerson": 3900,
+      "refundable": true,
+      "tags": ["Culture", "Guided"]
+    },
+    {
+      "id": "FLT-BOM-SIN-1",
+      "kind": "FLIGHT",
+      "city": "Singapore",
+      "title": "Singapore Airlines SQ-423 Return (BOM ↔ SIN)",
+      "provider": "Singapore Airlines",
+      "timing": "15 Dec 23:25 -> 19 Dec 17:40",
+      "pricePerPerson": 31200,
+      "refundable": true,
+      "tags": ["Non-stop", "30kg Baggage"]
+    },
+    {
+      "id": "ACT-SIN-GARDENS",
+      "kind": "ACTIVITY",
+      "city": "Singapore",
+      "title": "Gardens by the Bay: Cloud Forest & Flower Dome",
+      "provider": "Marina Experiences",
+      "timing": "17 Dec 10:00 - 14:00",
+      "pricePerPerson": 2800,
+      "refundable": true,
+      "tags": ["Nature", "Marina Bay"]
+    }
+  ],
+  "seedBookings": [
+    {
+      "bookingId": "BK-2026-7410",
+      "voucherCode": "TBO-VCH-88412",
+      "canonicalId": "PROP-001",
+      "propertyName": "Grand Plaza Hotel - Dubai",
+      "city": "Dubai",
+      "offerId": "HB-GP-DLX",
+      "supplier": "Hotelbeds",
+      "roomType": "DBL.DX - Deluxe Room",
+      "mealPlanLabel": "Bed & Breakfast (BB)",
+      "cancellationType": "FREE_CANCELLATION",
+      "cancellationLabel": "Free cancellation until 12 Dec 2026",
+      "guestName": "Aarav Mehta",
+      "checkIn": "2026-12-15",
+      "checkOut": "2026-12-18",
+      "nights": 3,
+      "rooms": 1,
+      "adults": 2,
+      "children": 0,
+      "hotelTotal": 33480,
+      "addOns": [
+        {
+          "addOnId": "TRF-DXB-PVT",
+          "kind": "TRANSFER",
+          "title": "Private Sedan Airport Transfer (DXB ↔ Hotel)",
+          "price": 4800
+        },
+        {
+          "addOnId": "ACT-DXB-SAFARI",
+          "kind": "ACTIVITY",
+          "title": "Red Dunes Desert Safari & BBQ Dinner",
+          "price": 8400
+        }
+      ],
+      "grandTotal": 46680,
+      "status": "CONFIRMED",
+      "history": [
+        {
+          "timestamp": "2026-11-28T10:15:00Z",
+          "event": "Booking confirmed via Hotelbeds (Voucher TBO-VCH-88412 issued)"
+        }
+      ],
+      "createdAt": "2026-11-28T10:15:00Z"
+    }
+  ]
+}

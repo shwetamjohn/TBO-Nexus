@@ -1,0 +1,309 @@
+[
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99201",
+    "name": "The Grand Plaza Htl",
+    "address": "Al Rigga Rd, Deira, Dubai, UAE",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "18422",
+    "phone": "97142958000",
+    "starRating": 4,
+    "propertyType": "Hotel",
+    "latitude": 25.2645,
+    "longitude": 55.3234,
+    "amenities": ["WiFi", "Pool", "Gym"],
+    "description": "Contemporary 4-star Deira hotel near Al Rigga Metro Station.",
+    "imageUrl": "/hotels/grand-plaza.svg",
+    "offers": [
+      {
+        "offerCode": "WB-GP-STD",
+        "roomType": "Standard Room",
+        "mealPlan": "Room Only",
+        "cancellation": "Non-refundable",
+        "basePrice": 27900,
+        "taxesAndFees": 2790,
+        "availability": "Available",
+        "roomsLeft": 8,
+        "simulateRevalidation": "PRICE_INCREASE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99202",
+    "name": "Jumeirah Beach Resort & Spa",
+    "address": "Jumeirah Beach Rd, Umm Suqeim, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "11416",
+    "phone": "+971 4 3480000",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 25.1415,
+    "longitude": 55.1892,
+    "amenities": ["Beachfront", "WiFi", "Swimming Pool", "Spa"],
+    "description": "Luxury family beachfront resort along Umm Suqeim coast.",
+    "imageUrl": "/hotels/jumeirah-beach.svg",
+    "offers": [
+      {
+        "offerCode": "WB-JBR-PRM",
+        "roomType": "Ocean Superior Room",
+        "mealPlan": "RO",
+        "cancellation": "Non-refundable",
+        "basePrice": 34860,
+        "taxesAndFees": 4200,
+        "availability": "Available",
+        "roomsLeft": 3,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99203",
+    "name": "Rove Downtown - Burj Khalifa View",
+    "address": "Al Mustaqbal St, Zabeel 2, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "119444",
+    "phone": "045619000",
+    "starRating": 3,
+    "propertyType": "Hotel",
+    "latitude": 25.2011,
+    "longitude": 55.2801,
+    "amenities": ["WiFi", "Gym", "Pool"],
+    "description": "Modern lifestyle stay in Downtown Dubai with views of Burj Khalifa.",
+    "imageUrl": "/hotels/rove-downtown.svg",
+    "offers": [
+      {
+        "offerCode": "WB-RD-BB",
+        "roomType": "Rover Room",
+        "mealPlan": "Breakfast",
+        "cancellation": "Free cancellation until 13 Dec 2026",
+        "freeCancelUntil": "2026-12-13T18:00:00Z",
+        "basePrice": 17600,
+        "taxesAndFees": 2110,
+        "availability": "Limited",
+        "roomsLeft": 2,
+        "simulateRevalidation": "SOLD_OUT"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99204",
+    "name": "Atlantis The Palm Resort",
+    "address": "Crescent Rd, Palm Jumeirah, DXB",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "211222",
+    "phone": "+97144262000",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 25.1307,
+    "longitude": 55.1174,
+    "amenities": ["Waterpark", "Private Beach", "WiFi", "Spa"],
+    "description": "Resort complex at the apex of Palm Jumeirah Crescent.",
+    "imageUrl": "/hotels/atlantis-palm.svg",
+    "offers": [
+      {
+        "offerCode": "WB-ATP-KNG",
+        "roomType": "Palm King Room",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 09 Dec 2026",
+        "freeCancelUntil": "2026-12-09T23:59:00Z",
+        "basePrice": 48900,
+        "taxesAndFees": 6350,
+        "availability": "Available",
+        "roomsLeft": 5,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99205",
+    "name": "JW Marriott Marquis Dubai",
+    "address": "SZR, Business Bay, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "121000",
+    "phone": "+971 4 4140000",
+    "starRating": 5,
+    "propertyType": "Hotel",
+    "latitude": 25.1859,
+    "longitude": 55.2586,
+    "amenities": ["WiFi", "Pool", "Spa", "Fitness Center"],
+    "description": "Business Bay luxury hotel close to Dubai Canal.",
+    "imageUrl": "/hotels/jw-marquis.svg",
+    "offers": [
+      {
+        "offerCode": "WB-JWM-STD",
+        "roomType": "Deluxe Room",
+        "mealPlan": "RO",
+        "cancellation": "Non-refundable",
+        "basePrice": 31200,
+        "taxesAndFees": 4050,
+        "availability": "Available",
+        "roomsLeft": 6,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99206",
+    "name": "Address Residences Downtown",
+    "address": "Boulevard Plaza Tower Area, Downtown Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "",
+    "phone": "+971 4 436 8900",
+    "starRating": 5,
+    "propertyType": "Hotel Apartments",
+    "latitude": 25.1966,
+    "longitude": 55.2759,
+    "amenities": ["Infinity Pool", "Kitchenette", "WiFi", "Spa"],
+    "description": "Serviced luxury residences adjacent to Address Downtown hotel complex.",
+    "imageUrl": "/hotels/address-downtown.svg",
+    "offers": [
+      {
+        "offerCode": "WB-ARD-1BR",
+        "roomType": "One Bedroom Residence",
+        "mealPlan": "RO",
+        "cancellation": "Free cancellation until 10 Dec 2026",
+        "freeCancelUntil": "2026-12-10T23:59:00Z",
+        "basePrice": 46200,
+        "taxesAndFees": 6000,
+        "availability": "Available",
+        "roomsLeft": 2,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99207",
+    "name": "Grand Plaza Movenpick Media City",
+    "address": "Al Falak Street, Dubai Media City, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "502233",
+    "phone": "+971 4 525 7777",
+    "starRating": 5,
+    "propertyType": "Hotel",
+    "latitude": 25.0981,
+    "longitude": 55.1583,
+    "amenities": ["Pool", "Free Wi-Fi", "Spa", "Convention Hall"],
+    "description": "Five-star business and leisure hotel in Media City near Palm Jumeirah.",
+    "imageUrl": "/hotels/grand-plaza-movenpick.svg",
+    "offers": [
+      {
+        "offerCode": "WB-GPM-DLX",
+        "roomType": "Superior King",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 12 Dec 2026",
+        "freeCancelUntil": "2026-12-12T23:59:00Z",
+        "basePrice": 32100,
+        "taxesAndFees": 4170,
+        "availability": "Available",
+        "roomsLeft": 5,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-99208",
+    "name": "Premier Inn Dubai Al Jaddaf",
+    "address": "Al Jaddaf Culture Village, Oud Metha Rd, Dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "postalCode": "33118",
+    "phone": "+971 4 521 9200",
+    "starRating": 3,
+    "propertyType": "Hotel",
+    "latitude": 25.2179,
+    "longitude": 55.3237,
+    "amenities": ["Rooftop Pool", "Free Wi-Fi", "Airport Shuttle"],
+    "description": "Value-focused hotel minutes from Al Jaddaf Metro and Dubai Frame.",
+    "imageUrl": "/hotels/premier-inn.svg",
+    "offers": [
+      {
+        "offerCode": "WB-PIJ-STD",
+        "roomType": "Standard Double",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 14 Dec 2026",
+        "freeCancelUntil": "2026-12-14T18:00:00Z",
+        "basePrice": 11400,
+        "taxesAndFees": 1370,
+        "availability": "Available",
+        "roomsLeft": 11,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-AUH-401",
+    "name": "Emirates Palace Abu Dhabi",
+    "address": "West Corniche Rd, Abu Dhabi, UAE",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "postalCode": "39999",
+    "phone": "97126909000",
+    "starRating": 5,
+    "propertyType": "Resort",
+    "latitude": 24.4619,
+    "longitude": 54.3171,
+    "amenities": ["Private Beach", "Spa", "WiFi", "Pool"],
+    "description": "Five-star landmark resort on Abu Dhabi West Corniche.",
+    "imageUrl": "/hotels/emirates-palace.svg",
+    "offers": [
+      {
+        "offerCode": "WB-EP-STD",
+        "roomType": "Pearl Room Sea View",
+        "mealPlan": "BB",
+        "cancellation": "Free cancellation until 09 Dec 2026",
+        "freeCancelUntil": "2026-12-09T23:59:00Z",
+        "basePrice": 59800,
+        "taxesAndFees": 7770,
+        "availability": "Available",
+        "roomsLeft": 4,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  },
+  {
+    "supplier": "WebBeds",
+    "supplierHotelCode": "WB-SIN-501",
+    "name": "Marina Bay Sands",
+    "address": "10 Bayfront Ave, Singapore 018956",
+    "city": "Singapore",
+    "country": "Singapore",
+    "postalCode": "018956",
+    "phone": "+6566888868",
+    "starRating": 5,
+    "propertyType": "Hotel",
+    "latitude": 1.2836,
+    "longitude": 103.8605,
+    "amenities": ["Infinity Pool", "WiFi", "Spa", "Gym"],
+    "description": "Marina Bay luxury hotel with iconic rooftop infinity pool.",
+    "imageUrl": "/hotels/marina-bay.svg",
+    "offers": [
+      {
+        "offerCode": "WB-MBS-PRE",
+        "roomType": "Premier Garden View",
+        "mealPlan": "Breakfast Included",
+        "cancellation": "Free cancellation until 10 Dec 2026",
+        "freeCancelUntil": "2026-12-10T23:59:00Z",
+        "basePrice": 51900,
+        "taxesAndFees": 9340,
+        "availability": "Available",
+        "roomsLeft": 4,
+        "simulateRevalidation": "STABLE"
+      }
+    ]
+  }
+]
