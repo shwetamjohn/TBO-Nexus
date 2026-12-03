@@ -9,7 +9,9 @@ import type {
 } from '../../shared/types.js';
 import { api } from './api/client.js';
 import { ActivitiesView } from './components/ActivitiesView.js';
+import { AdminPortal } from './components/AdminPortal.js';
 import { BookingsView } from './components/BookingsView.js';
+import { CopilotPanel } from './components/CopilotPanel.js';
 import { HeroSearch, type SearchCriteria } from './components/HeroSearch.js';
 import { HotelCard } from './components/HotelCard.js';
 import { RevalidateModal } from './components/RevalidateModal.js';
@@ -50,6 +52,7 @@ export function App() {
     offer: StandardizedOffer;
   } | null>(null);
   const [bookingToast, setBookingToast] = useState('');
+  const [copilotPrompt, setCopilotPrompt] = useState<string | undefined>();
 
   const loadHotels = useCallback(async () => {
     setLoadingHotels(true);
@@ -280,7 +283,10 @@ export function App() {
         {activeTab === 'activities' && (
           <ActivitiesView
             addOns={addOns}
-            onAskCopilot={() => setActiveTab('copilot')}
+            onAskCopilot={(prompt) => {
+              setCopilotPrompt(prompt);
+              setActiveTab('copilot');
+            }}
           />
         )}
 
@@ -296,16 +302,30 @@ export function App() {
           <BookingsView
             bookings={bookings}
             onRefresh={() => void loadWorkspaceMeta()}
-            onOpenCopilotWithPrompt={() => setActiveTab('copilot')}
+            onOpenCopilotWithPrompt={(prompt) => {
+              setCopilotPrompt(prompt);
+              setActiveTab('copilot');
+            }}
           />
         )}
 
-        {(activeTab === 'admin' || activeTab === 'copilot') && (
-          <section className="page-body">
-            <div className="hotel-card">
-              Loading workspace module...
-            </div>
-          </section>
+        {activeTab === 'admin' && (
+          <AdminPortal
+            onInventoryUpdated={() => {
+              void loadHotels();
+              void loadWorkspaceMeta();
+            }}
+          />
+        )}
+
+        {activeTab === 'copilot' && (
+          <CopilotPanel
+            initialPrompt={copilotPrompt}
+            onActionExecuted={() => {
+              void loadWorkspaceMeta();
+              void loadHotels();
+            }}
+          />
         )}
       </main>
 
