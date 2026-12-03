@@ -4,6 +4,7 @@ import { inventoryStore } from './store/inventoryStore.js';
 import { inventoryRouter } from './routes/inventory.js';
 import { adminRouter } from './routes/admin.js';
 import { bookingsRouter } from './routes/bookings.js';
+import { copilotRouter } from './routes/copilot.js';
 
 export async function createApp() {
   await inventoryStore.init();
@@ -19,6 +20,7 @@ export async function createApp() {
   app.use('/api', inventoryRouter);
   app.use('/api/admin', adminRouter);
   app.use('/api', bookingsRouter);
+  app.use('/api', copilotRouter);
 
   return app;
 }
